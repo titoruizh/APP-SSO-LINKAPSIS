@@ -9,7 +9,7 @@ Aplicación web de Seguridad y Salud Ocupacional desarrollada para LINKAPSIS que
 - Registro de capacitaciones por trabajador, con control de vencimientos.
 - Plan de cumplimiento por proyecto.
 - Documentos legales: reglamento interno, políticas y matriz de riesgos.
-- Seis roles con acceso controlado, incluido uno restringido para datos de salud.
+- Acceso por roles; los datos de salud solo los ve el administrador o el propio trabajador.
 - Documentos almacenados en SharePoint.
 
 Antes esta información estaba repartida en planillas y carpetas. Se migraron 481 registros históricos.
